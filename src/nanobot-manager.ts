@@ -37,7 +37,7 @@ const RLN_TOOLS = [
   'mpp_pay',
 ] as const
 
-// kaleido-mcp serves every RLN tool as wdk_* and rln_*; local skills use wdk_*, @kaleidorg/mind skills use rln_*.
+// kaleido-mcp serves every RLN tool as wdk_* and rln_*; local skills use wdk_*, @kaleidoswap/mind skills use rln_*.
 const KALEIDO_MCP_ENABLED_TOOLS = [
   ...RLN_TOOLS.map((name) => `wdk_${name}`),
   ...RLN_TOOLS.map((name) => `rln_${name}`),
@@ -388,7 +388,7 @@ export class NanobotManager {
     }
     const missing = missingMindSkills(localSkillsDir)
     if (missing.length > 0) {
-      process.stderr.write(`[nanobot] @kaleidorg/mind does not ship: ${missing.join(', ')} (upgrade the package)\n`)
+      process.stderr.write(`[nanobot] @kaleidoswap/mind does not ship: ${missing.join(', ')} (upgrade the package)\n`)
     }
   }
 

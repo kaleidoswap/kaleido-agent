@@ -1,5 +1,5 @@
 /**
- * Skill sources. Generic skills ship in the @kaleidorg/mind package; skills/
+ * Skill sources. Generic skills ship in the @kaleidoswap/mind package; skills/
  * holds only the agent-specific ones (scheduled loops, `!` bash injections,
  * dashboard action blocks). A local skill wins over a packaged one of the same name.
  */
@@ -42,7 +42,7 @@ export function canonicalSkillName(name: string): string {
 export function getMindSkillsDir(): string | null {
   if (process.env.KALEIDO_MIND_SKILLS_DIR) return resolve(process.env.KALEIDO_MIND_SKILLS_DIR)
   try {
-    const loader = createRequire(import.meta.url).resolve('@kaleidorg/mind/skills')
+    const loader = createRequire(import.meta.url).resolve('@kaleidoswap/mind/skills')
     return resolve(dirname(loader), '..', '..', 'skills')
   } catch {
     return null
@@ -78,7 +78,7 @@ export function listSkillSources(localDir: string = getSkillsDir()): SkillSource
   return [...sources.values()].sort((a, b) => a.name.localeCompare(b.name))
 }
 
-/** Mind skills this agent expects but the installed @kaleidorg/mind does not ship. */
+/** Mind skills this agent expects but the installed @kaleidoswap/mind does not ship. */
 export function missingMindSkills(localDir: string = getSkillsDir()): string[] {
   const available = new Set(listSkillSources(localDir).map((source) => source.name))
   return MIND_SKILLS.filter((name) => !available.has(name))

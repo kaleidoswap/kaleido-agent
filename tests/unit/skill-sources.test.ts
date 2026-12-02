@@ -51,7 +51,7 @@ describe('skill sources', () => {
     expect(resolveSkillDir('unknown', localDir)).toBeNull()
   })
 
-  it('maps skills merged in @kaleidorg/mind to the skill that now covers them', () => {
+  it('maps skills merged in @kaleidoswap/mind to the skill that now covers them', () => {
     expect(canonicalSkillName('dca')).toBe('portfolio-manager')
     expect(canonicalSkillName('kaleido-lsps')).toBe('channel-manager')
     expect(canonicalSkillName('cross-l2')).toBe('kaleido-trading')
@@ -63,7 +63,7 @@ describe('skill sources', () => {
     expect(missingMindSkills(localDir)).not.toContain('kaleido-trading')
   })
 
-  it('finds the installed @kaleidorg/mind package', () => {
+  it('finds the installed @kaleidoswap/mind package', () => {
     delete process.env.KALEIDO_MIND_SKILLS_DIR
     const names = listSkillSources(localDir).filter((s) => s.origin === 'mind').map((s) => s.name)
     expect(names).toContain('kaleido-trading')

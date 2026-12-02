@@ -93,7 +93,7 @@ In `skill` mode, Nanobot manages all MCP connections and the agent uses the `kal
 Skills are SKILL.md files loaded at runtime that give the agent its operational logic. They come from two places, merged into the Nanobot workspace on every sync (`npm run sync-skills`, gateway start):
 
 - **`skills/`** — agent-specific skills: the scheduled loops, `!`kaleido command`` bash injections (executed and inlined before reaching the LLM), and dashboard action blocks.
-- **[`@kaleidorg/mind`](https://www.npmjs.com/package/@kaleidorg/mind)** — the shared, generic KaleidoSwap skills, installed as a dependency and copied from the package. A local skill with the same name wins. Set `KALEIDO_MIND_SKILLS_DIR` to point at a local checkout instead.
+- **[`@kaleidoswap/mind`](https://www.npmjs.com/package/@kaleidoswap/mind)** — the shared, generic KaleidoSwap skills, installed as a dependency and copied from the package. A local skill with the same name wins. Set `KALEIDO_MIND_SKILLS_DIR` to point at a local checkout instead.
 
 | Skill | Source | Purpose |
 |-------|--------|---------|
@@ -419,7 +419,7 @@ npm test                   # Unit tests (Vitest)
 npm run test:integration   # Integration tests (requires MCP servers)
 npm run coverage           # v8 coverage report
 
-npm run sync-skills        # Sync skills/ + @kaleidorg/mind skills to the Nanobot workspace
+npm run sync-skills        # Sync skills/ + @kaleidoswap/mind skills to the Nanobot workspace
 npm run validate           # Validate Nanobot config
 npm run gateway:status     # Check Nanobot gateway status
 ```

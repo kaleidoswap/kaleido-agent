@@ -11,9 +11,9 @@ importers:
       '@anthropic-ai/sdk':
         specifier: ^0.131.0
         version: 0.131.0(zod@4.6.5)
-      '@kaleidorg/mind':
-        specifier: ^0.10.2
-        version: 0.10.2
+      '@kaleidoswap/mind':
+        specifier: ^0.11.1
+        version: 0.11.1
       '@modelcontextprotocol/sdk':
         specifier: ^1.32.1
         version: 1.32.1(zod@4.6.5)
@@ -410,8 +410,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kaleidorg/mind@0.10.2':
-    resolution: {integrity: sha512-4obvKx7+sfSB8Cg/Oqo/91GNEkyMicUvyEJ32ivzHGoLosLSKoEiKBOvdrawrPOdZb4kqggdRA/+fpYnwRRi5w==}
+  '@kaleidoswap/mind@0.11.1':
+    resolution: {integrity: sha512-iyqyFo1IHNWBkOXBDuEHz/RcA30Ub+sXjxdlUAUJRO9W0dX/eveY57QJvnlD7U/uyjhj/PYQjRfgWmO2B4YGLw==}
     peerDependencies:
       '@qvac/sdk': '>=0.20.0'
     peerDependenciesMeta:
@@ -1509,7 +1509,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@kaleidorg/mind@0.10.2': {}
+  '@kaleidoswap/mind@0.11.1': {}
 
   '@modelcontextprotocol/sdk@1.32.1(zod@4.6.5)':
     dependencies:

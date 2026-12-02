@@ -90,7 +90,7 @@ make status   # curl /status (full state JSON)
     ├── AGENTS.md            # Operating instructions
     ├── TOOLS.md             # Available tools
     ├── HEARTBEAT.md         # Health check tasks
-    ├── skills/              # Synced from /skills + @kaleidorg/mind
+    ├── skills/              # Synced from /skills + @kaleidoswap/mind
     ├── memory/              # Persistent memory
     └── sessions/            # Chat sessions
 ```
@@ -100,7 +100,7 @@ make status   # curl /status (full state JSON)
 Markdown-based agent behaviors (SKILL.md + references/). `skills/` keeps only agent-specific skills
 (loops, `!` bash injections, dashboard action blocks): kaleidoagent, portfolio-manager, channel-manager,
 wallet-assistant. Generic skills (kaleido-trading, kaleido-node, rgb-lightning-node,
-paid-data, bitrefill) come from the `@kaleidorg/mind` package; `src/skill-sources.ts` lists them and
+paid-data, bitrefill) come from the `@kaleidoswap/mind` package; `src/skill-sources.ts` lists them and
 resolves names (local wins). Don't re-add copies of mind skills here — change them in kaleido-mind.
 
 ### Webapp (`/webapp`)

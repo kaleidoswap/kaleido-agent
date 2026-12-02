@@ -9,7 +9,7 @@ logs/
 .claude
 .nanobot/config.json
 .nanobot/workspace/sessions
-.nanobot/gateway.pid# Generic skills are copied from @kaleidorg/mind at sync time
+.nanobot/gateway.pid# Generic skills are copied from @kaleidoswap/mind at sync time
 .nanobot/workspace/skills/kaleido-trading
 .nanobot/workspace/skills/kaleido-node
 .nanobot/workspace/skills/rgb-lightning-node
